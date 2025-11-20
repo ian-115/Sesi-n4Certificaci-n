@@ -1,0 +1,6 @@
+c:\users\ianan\onedrive\documentos\visual studio 2012\Projects\Sesion4Certificacion\Sesion4Certificacion\bin\Debug\Sesion4Certificacion.exe.config
+c:\users\ianan\onedrive\documentos\visual studio 2012\Projects\Sesion4Certificacion\Sesion4Certificacion\bin\Debug\Sesion4Certificacion.exe
+c:\users\ianan\onedrive\documentos\visual studio 2012\Projects\Sesion4Certificacion\Sesion4Certificacion\bin\Debug\Sesion4Certificacion.pdb
+c:\users\ianan\onedrive\documentos\visual studio 2012\Projects\Sesion4Certificacion\Sesion4Certificacion\obj\Debug\Sesion4Certificacion.csprojResolveAssemblyReference.cache
+c:\users\ianan\onedrive\documentos\visual studio 2012\Projects\Sesion4Certificacion\Sesion4Certificacion\obj\Debug\Sesion4Certificacion.exe
+c:\users\ianan\onedrive\documentos\visual studio 2012\Projects\Sesion4Certificacion\Sesion4Certificacion\obj\Debug\Sesion4Certificacion.pdb
